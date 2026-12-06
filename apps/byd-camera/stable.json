@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "byd-camera",
   "packageName": "vn.duy.bydcamera",
-  "versionName": "0.3.52",
-  "versionCode": 63,
+  "versionName": "0.3.53",
+  "versionCode": 64,
   "minSdk": 29,
-  "notes": "Bổ sung trong Nhà phát triển: Xóa ZIP log và ảnh đã tạo, Xuất ZIP log + ảnh và Xuất ZIP log + ảnh gốc. Bộ ảnh mới lấy từ cùng một frame live qua daemon: 4 camera mắt cá, ảnh ghép, góc hông, điểm mù, bánh xe, camera sau và bố cục các tab. PNG có tên kèm độ phân giải; chế độ ảnh gốc giữ độ phân giải mosaic nguồn. Sau khi lưu ZIP thành công, dọn log/ảnh cũ và các ZIP do app tạo trong Download/BYD Camera, giữ ZIP và bộ ảnh mới để gửi GitHub rồi bắt đầu phiên log mới. Cần camera đang live để chụp; không đổi cấu hình hoặc token. Đã kiểm thử chụp/xuất/dọn, 120 unit test, lint và cài đè cùng chữ ký trên giả lập; cần xác nhận trên DiLink thực tế.",
+  "notes": "Tab Camera FSD hiển thị một ảnh camera 360 toàn màn hình theo thời gian thực. Vuốt ngang để xoay quanh xe, vuốt dọc để đổi độ cao góc nhìn. Có hai chế độ Giản lược và Ảnh camera. Chọn Camera FSD làm tab mặc định để tự mở khi camera 360 của xe xuất hiện. Hình được chiếu từ bốn camera lên mặt đường chung với vành cong ở xa và mô hình xe ở giữa. FSD giữ nguyên khi tắt xi nhan, phủ toàn màn hình camera 360 của xe và đóng khi màn 360 của xe kết thúc hoặc khi bấm Đóng. Camera lùi của xe được ưu tiên. Góc nhìn xung quanh là ước lượng.",
   "assets": {
     "arm64-v8a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.52/BYD-Camera-0.3.52-release-arm64.apk",
-      "size": 345838,
-      "sha256": "d193c4204c784be94c16ab69ad30409cfb73054ac656b15ac25d7849ff65bb5a"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.53/BYD-Camera-0.3.53-release-arm64.apk",
+      "size": 364726,
+      "sha256": "397d2e0d7a85762a9cecc8f90b55facd6fdf628a8bf7e5ccdea493c355f784b5"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.52/BYD-Camera-0.3.52-release-arm32.apk",
-      "size": 345838,
-      "sha256": "d193c4204c784be94c16ab69ad30409cfb73054ac656b15ac25d7849ff65bb5a"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.53/BYD-Camera-0.3.53-release-arm32.apk",
+      "size": 364726,
+      "sha256": "397d2e0d7a85762a9cecc8f90b55facd6fdf628a8bf7e5ccdea493c355f784b5"
     }
   }
 }
