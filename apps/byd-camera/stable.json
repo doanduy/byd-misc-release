@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "byd-camera",
   "packageName": "vn.duy.bydcamera",
-  "versionName": "0.3.53",
-  "versionCode": 64,
+  "versionName": "0.3.54",
+  "versionCode": 65,
   "minSdk": 29,
-  "notes": "Tab Camera FSD hiển thị một ảnh camera 360 toàn màn hình theo thời gian thực. Vuốt ngang để xoay quanh xe, vuốt dọc để đổi độ cao góc nhìn. Có hai chế độ Giản lược và Ảnh camera. Chọn Camera FSD làm tab mặc định để tự mở khi camera 360 của xe xuất hiện. Hình được chiếu từ bốn camera lên mặt đường chung với vành cong ở xa và mô hình xe ở giữa. FSD giữ nguyên khi tắt xi nhan, phủ toàn màn hình camera 360 của xe và đóng khi màn 360 của xe kết thúc hoặc khi bấm Đóng. Camera lùi của xe được ưu tiên. Góc nhìn xung quanh là ước lượng.",
+  "notes": "Hiệu chỉnh 14 góc quan sát từ bộ camera 360 trên Sealion 6. Góc trên cao 2:3 dùng cùng tỷ lệ theo chiều dọc và ngang, căn lại hình xe và cân sáng giữa bốn nguồn. Thêm tab Hông rộng với hai góc 110° và tab Sau cao tốc với góc 84°. Có thể ẩn hoặc hiện vạch khoảng cách tham chiếu trên mặt đường phẳng.",
   "assets": {
     "arm64-v8a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.53/BYD-Camera-0.3.53-release-arm64.apk",
-      "size": 364726,
-      "sha256": "397d2e0d7a85762a9cecc8f90b55facd6fdf628a8bf7e5ccdea493c355f784b5"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.54/BYD-Camera-0.3.54-release-arm64.apk",
+      "size": 389503,
+      "sha256": "235303fe5c6fb55a310632985b218c6a6f23e7c5467c49dabf7eb9026dc63326"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.53/BYD-Camera-0.3.53-release-arm32.apk",
-      "size": 364726,
-      "sha256": "397d2e0d7a85762a9cecc8f90b55facd6fdf628a8bf7e5ccdea493c355f784b5"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.54/BYD-Camera-0.3.54-release-arm32.apk",
+      "size": 389503,
+      "sha256": "235303fe5c6fb55a310632985b218c6a6f23e7c5467c49dabf7eb9026dc63326"
     }
   }
 }
