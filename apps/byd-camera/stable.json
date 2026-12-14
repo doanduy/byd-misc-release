@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "appId": "byd-camera",
   "packageName": "vn.duy.bydcamera",
-  "versionName": "0.3.54",
-  "versionCode": 65,
+  "versionName": "0.3.55",
+  "versionCode": 66,
   "minSdk": 29,
-  "notes": "Hiệu chỉnh 14 góc quan sát từ bộ camera 360 trên Sealion 6. Góc trên cao 2:3 dùng cùng tỷ lệ theo chiều dọc và ngang, căn lại hình xe và cân sáng giữa bốn nguồn. Thêm tab Hông rộng với hai góc 110° và tab Sau cao tốc với góc 84°. Có thể ẩn hoặc hiện vạch khoảng cách tham chiếu trên mặt đường phẳng.",
+  "notes": "Bố cục Auto khi xi nhan cho phép chọn 2 hoặc 3 ô và chỉnh ngưỡng cao tốc từ 40 đến 70 km/h (mặc định 45). Chạm ô 70% để đổi giữa cột A và gương, giữ để phóng to. Viền xanh chỉ góc trước, viền vàng chỉ góc sau. Ưu tiên tốc độ xe, có thể cấp quyền vị trí để dùng GPS dự phòng. Cải thiện hai vùng sát cản trong ảnh 360° từ trên cao. Vùng bù ảnh chỉ mang tính minh họa.",
   "assets": {
     "arm64-v8a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.54/BYD-Camera-0.3.54-release-arm64.apk",
-      "size": 389503,
-      "sha256": "235303fe5c6fb55a310632985b218c6a6f23e7c5467c49dabf7eb9026dc63326"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.55/BYD-Camera-0.3.55-release-arm64.apk",
+      "size": 400567,
+      "sha256": "6d85013f9baa55b94f0fdab4156e759d2ef5847a6fefbdcb922692b5f624cfe4"
     },
     "armeabi-v7a": {
-      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.54/BYD-Camera-0.3.54-release-arm32.apk",
-      "size": 389503,
-      "sha256": "235303fe5c6fb55a310632985b218c6a6f23e7c5467c49dabf7eb9026dc63326"
+      "url": "https://github.com/doanduy/byd-misc-release/releases/download/byd-camera/v0.3.55/BYD-Camera-0.3.55-release-arm32.apk",
+      "size": 400567,
+      "sha256": "6d85013f9baa55b94f0fdab4156e759d2ef5847a6fefbdcb922692b5f624cfe4"
     }
   }
 }
